@@ -4,3 +4,4 @@ numpy>=1.26
 pytrends>=4.9.2
 plotly>=5.20
 openpyxl>=3.1
+urllib3==1.26.20
